@@ -1,0 +1,166 @@
+/* Bounce Lab — page styling. A bright lab bench look: white toolbar with
+   hairline dividers, pill buttons, one coral accent. System fonts only, so
+   the page makes no network request of any kind. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #d7e5f4;
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  color: #22304a;
+}
+
+#app {
+  width: 1280px;
+  height: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: #f2f8ff;
+}
+
+#toolbar {
+  height: 56px;
+  flex: 0 0 56px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 8px;
+  background: #ffffff;
+  border-bottom: 1px solid #c9d9ee;
+  box-shadow: 0 1px 6px rgba(50, 80, 130, 0.08);
+  z-index: 3;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #e8503f;
+  white-space: nowrap;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding-left: 7px;
+  border-left: 1px solid #dde7f3;
+}
+
+.group:first-of-type {
+  border-left: none;
+  padding-left: 0;
+}
+
+#toolbar button {
+  appearance: none;
+  border: 1px solid #cfdff2;
+  background: #eef4fb;
+  color: #22304a;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.12s ease, color 0.12s ease, transform 0.05s ease;
+}
+
+#toolbar button:hover {
+  background: #ddebfc;
+}
+
+#toolbar button:active {
+  transform: translateY(1px);
+}
+
+#toolbar button.active {
+  background: #2f6fed;
+  border-color: #2f6fed;
+  color: #ffffff;
+}
+
+#stage-wrap {
+  position: relative;
+  width: 1280px;
+  height: 664px;
+  flex: 0 0 664px;
+}
+
+#stage {
+  display: block;
+  width: 1280px;
+  height: 664px;
+  cursor: grab;
+  touch-action: none;
+}
+
+#stats {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(160, 185, 220, 0.8);
+  font-size: 12px;
+  font-weight: 600;
+  color: #33507c;
+  pointer-events: none;
+}
+
+#title-card {
+  position: absolute;
+  left: 35%;
+  top: 44%;
+  transform: translate(-50%, -50%);
+  width: 480px;
+  padding: 26px 34px 22px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #c9d9ee;
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(40, 70, 120, 0.25);
+  cursor: pointer;
+}
+
+#title-card.hidden {
+  display: none;
+}
+
+#title-card h1 {
+  margin: 0;
+  font-size: 46px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: #e8503f;
+}
+
+#title-card .tagline {
+  margin: 2px 0 12px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.42em;
+  color: #33507c;
+}
+
+#title-card .how {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #41597e;
+}
+
+#title-card .start {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #2f6fed;
+}
