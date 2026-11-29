@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bounce Lab — Physics Playground</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="toolbar">
+    <div class="brand">BOUNCE&nbsp;LAB</div>
+    <nav class="group" aria-label="Tools">
+      <button data-tool="drag" class="active" title="Drag and fling pieces (1)">Drag</button>
+      <button data-tool="ball" title="Spawn a ball — drag to size it (2)">Ball</button>
+      <button data-tool="crate" title="Spawn a crate — drag to size it (3)">Crate</button>
+      <button data-tool="plank" title="Spawn a plank — drag for length and angle (4)">Plank</button>
+      <button data-tool="wedge" title="Spawn a wedge — drag to size it (5)">Wedge</button>
+      <button data-tool="boulder" title="Spawn a heavy boulder — drag to size it (6)">Rock</button>
+      <button data-tool="pin" title="Pin a piece to the room so it swings (7)">Pin</button>
+      <button data-tool="rope" title="Tie two points with a rope — click, then click (8)">Rope</button>
+      <button data-tool="spring" title="Join two points with a spring — click, then click (9)">Spring</button>
+      <button data-tool="bomb" title="Detonate a bomb (0)">Bomb</button>
+      <button data-tool="vortex" title="Hold to stir a vortex (Q)">Vortex</button>
+      <button data-tool="eraser" title="Erase pieces and joints (E)">Erase</button>
+    </nav>
+    <nav class="group" aria-label="Scenes">
+      <button data-scene="tower" title="A tower and a wrecking crane">Tower</button>
+      <button data-scene="dominoes" title="A domino run with a prize pyramid">Domino</button>
+      <button data-scene="pyramid" title="A big crate pyramid">Pyramid</button>
+      <button data-scene="cradle" title="Newton's cradle">Cradle</button>
+    </nav>
+    <nav class="group" aria-label="Gravity">
+      <button data-gravity="down" class="active" title="Gravity down">&#8595;</button>
+      <button data-gravity="left" title="Gravity left">&#8592;</button>
+      <button data-gravity="up" title="Gravity up">&#8593;</button>
+      <button data-gravity="right" title="Gravity right">&#8594;</button>
+      <button data-gravity="zero" title="Zero gravity">&#8709;</button>
+    </nav>
+    <nav class="group" aria-label="Playback">
+      <button id="btn-pause" title="Pause or resume (Space)">Pause</button>
+      <button id="btn-slow" title="Slow motion">Slow</button>
+      <button id="btn-clear" title="Remove everything you built">Clear</button>
+      <button id="btn-sound" title="Toggle synthesized sound">Sound on</button>
+    </nav>
+  </header>
+  <div id="stage-wrap">
+    <canvas id="stage" width="1280" height="664"></canvas>
+    <div id="stats">Objects 0 · Tool: Drag</div>
+    <div id="title-card">
+      <h1>Bounce Lab</h1>
+      <p class="tagline">PHYSICS PLAYGROUND</p>
+      <p class="how">
+        Pick a tool and build with balls, crates, planks, wedges and boulders.
+        Tie things together with pins, ropes and springs — then knock it all
+        down with a bomb or a vortex. Try the Tower, Domino, Pyramid and
+        Cradle scenes, and flip gravity when a build gets stuck to the floor.
+      </p>
+      <p class="start">Click anywhere to start building</p>
+    </div>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
